@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m @Chrisnigel<br><br>- 👀 I’m interested in ...development projects based on any language<br><br>- 🌱 I’m currently learning ...to be a full stack developer<br><br>- 💞️ I’m looking to collaborate on ...projects and volunteer work in the tech industry.<br><br>- 📫 How to reach me ...You can either email me on(chrispuskamah@gmail.com) or message me on ig(@_.ga_bzy._)<br><br>- <br>- ⚡ Fun fact: ...I consider  well structured technology to be indistinguishable from magic.<br><br>
+👋 Hi, I’m @Chrisnigel<br><br>- 👀 I’m interested in ...development projects based on any language<br><br>- 🌱 I’m currently learning ...to be a full stack developer<br><br>- 💞️ I’m looking to collaborate on ...projects and volunteer work in the tech industry.<br><br>- 📫 How to reach me ...You can either email me on(chrispuskamah@gmail.com) or message me on ig(@crissnigel)<br><br>- <br>- ⚡ Fun fact: ...I consider  well structured technology to be indistinguishable from magic.<br><br>
 
 
 ## 🌐 Socials:
